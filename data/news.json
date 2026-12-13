@@ -1,19 +1,7 @@
 {
-  "last_updated": "2026-12-12 17:30 UTC",
+  "last_updated": "2026-12-13 07:03 UTC",
   "feed_mode": "live-expanded",
   "items": [
-    {
-      "title": "Polk County, Florida, restaurants with the most violations during November 2026 inspections - NewsBreak: Local News & Alerts",
-      "city": "Polk County",
-      "category": "Restaurant",
-      "status": "Update",
-      "date": "Dec 08, 2026",
-      "summary": "Polk County, Florida, restaurants with the most violations during November 2026 inspections NewsBreak: Local News & Alerts",
-      "source": "NewsBreak: Local News & Alerts",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQXlXb1laYm1USHlTVDR2ZDZyY0l1UkYwcXdDYmNHWEZ0b3VSMGdLM2psMHBaYk42YjJtY1l3emd6cDBFSmxqaWIyUFNKdGlPOW9NcEh1WUVUeml5Vm5URTlkRG41Z2F4VFVEYkIxcHVMekhORmpEY2RqSXVpYjBkbm4xWlpUQTlrREN0Wi1NYkttMVBxb1JsYWszVzNsSllubUdrRmJaSEppNDQzVm9ZUlR2bjFSc25UVUFaaXlhWjZpeURfUGlSRUMzdVkwUG5tMUs4UVJNMmpTVFJOTnFTd0lR?oc=5",
-      "featured": false
-    },
     {
       "title": "Don't want to cook on Thanksgiving? Many Polk restaurants are open - Lakeland Ledger",
       "city": "Lakeland",
@@ -111,15 +99,15 @@
       "featured": false
     },
     {
-      "title": "More details emerge on East Polk toll road, including interchanges - Lakeland Ledger",
-      "city": "Lakeland",
-      "category": "Infrastructure",
+      "title": "Iowa Governor-Elect Rob Sand discusses affordable housing policy during Davenport visit - WQAD",
+      "city": "Davenport",
+      "category": "Housing",
       "status": "Update",
-      "date": "Aug 31, 2026",
-      "summary": "More details emerge on East Polk toll road, including interchanges Lakeland Ledger",
-      "source": "Lakeland Ledger",
+      "date": "Dec 10, 2026",
+      "summary": "Iowa Governor-Elect Rob Sand discusses affordable housing policy during Davenport visit WQAD",
+      "source": "WQAD",
       "image": "",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWlZlTnR1QTVwOEViN2FJYi11U3ZGdExLRC1DNE0wQlFjeU1FOWRSQzFTZ3JWTHpISzFXU3Z4R2hLUzYtUUJORjVkSkxKZWhlbFhkTjQyaW1Jbl9TaW9idDkzdEZBQjZLZmhVS1h5TVZtWjE4d0w5TWloU3hKZV9OX2wwdm5aUFVmX1hDb2FydlcwMEtJLXlPTlljT0RRdWVaRFdfd0ZjcVE3SjdnNHZxMjlsTTN3aEdGSGljY0RlV0g3azYtbHNlYlJJLUR4bFJnLVhPMWhhTzEtRXZGa2t4QXE1TFVGQjA5UlVV?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdWZTWlpVVmFfVU5HbGIwVXpibV92WGZKb1ZWeGplakd4bnFGU1NvYmxPM1pMVTdDYUJPRWFMbnNRWHhzRmFjLWNaR2tYMjNBUzFJRTI1YXVIWkY1ZWpCdWpOd2l3cC1xajQ5N1VoejhtQnY5RlJOd1BYYTRaUkV5a3hfeTAyWU5fSWtWVEhubU84eFVxU2Qwclo5VjB5X0Z5dDhhZUJDakNzeDRUMDhkVEk0WXlpWlBKM0NleVFzTHozTXFIWGtwTmtQU19TV3hTWWsyZUttYTc0QXVTaDA3ZnYtakkyUHhHdUwwMVdpNGZaN002c3ZSeXR3?oc=5",
       "featured": false
     },
     {
@@ -132,18 +120,6 @@
       "source": "WVIK, Quad Cities NPR",
       "image": "",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLWctNy04cjRsdnlNYV8zYjN5NThDanZsLS1seWZLYXp2NGhHWnJnVFFFVmFxTnQ0NC1GdWMtTXo1Zi1VcU0wb2lRa2UtYlNKNk9CUVpFanM1cGs5MnJ6eGF1QXdnZmtBZ3FvRjQtbEZlRzZCOXNLWGFZeHNGNjBNVmF6R25Hem1tbVZBcVltYzdsTjBKZWNveEpjN3FlWDB0U3hqeDBuQXAtUnBmc1lOdWwyQ0dndzU0TEtWVEUzNA?oc=5",
-      "featured": false
-    },
-    {
-      "title": "Iowa Governor-Elect Rob Sand discusses affordable housing policy during Davenport visit - WQAD",
-      "city": "Davenport",
-      "category": "Housing",
-      "status": "Update",
-      "date": "Dec 10, 2026",
-      "summary": "Iowa Governor-Elect Rob Sand discusses affordable housing policy during Davenport visit WQAD",
-      "source": "WQAD",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdWZTWlpVVmFfVU5HbGIwVXpibV92WGZKb1ZWeGplakd4bnFGU1NvYmxPM1pMVTdDYUJPRWFMbnNRWHhzRmFjLWNaR2tYMjNBUzFJRTI1YXVIWkY1ZWpCdWpOd2l3cC1xajQ5N1VoejhtQnY5RlJOd1BYYTRaUkV5a3hfeTAyWU5fSWtWVEhubU84eFVxU2Qwclo5VjB5X0Z5dDhhZUJDakNzeDRUMDhkVEk0WXlpWlBKM0NleVFzTHozTXFIWGtwTmtQU19TV3hTWWsyZUttYTc0QXVTaDA3ZnYtakkyUHhHdUwwMVdpNGZaN002c3ZSeXR3?oc=5",
       "featured": false
     },
     {
@@ -183,15 +159,27 @@
       "featured": false
     },
     {
-      "title": "Haines City CRA Manager Targets Housing, Amendment 3 Risk - Hoodline",
-      "city": "Haines City",
+      "title": "John Deere Foundation Commits $1 Million to Housing in Davenport - John Deere",
+      "city": "Davenport",
       "category": "Housing",
       "status": "Update",
-      "date": "Dec 10, 2026",
-      "summary": "Haines City CRA Manager Targets Housing, Amendment 3 Risk Hoodline",
-      "source": "Hoodline",
+      "date": "Sep 08, 2026",
+      "summary": "John Deere Foundation Commits $1 Million to Housing in Davenport John Deere",
+      "source": "John Deere",
       "image": "",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNENYYnd1YUZpVkZja0k3RXF3NnlJa3NQV1doS2NFZjYzMmpLUjV5QjZrb2tEaGNwQjJmNEQwczRiU3JCSUtpRy16VmJQd1JlSlFSWmpzT3R3REV5UEdfbDBFWGFhVkduTnZLZS1maDRSYTRYTS13TlpsVTN4SU9EX0IzMnBpcTR2UjJyYTdiQTUtWTlZTDg5RnVCbWdlYlcySzNYZzVB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NSTJ5WGFDMGNHS3FyRU0yVy1hVmRjSVg4Z1JOWjlUcHB0dzgza1Zlb1lhQmtZZzkyamNTMGFNcnVSSElSNWpUSTdjM3k5Ukl6bTluS1hhbHVpa2w3YkhwYmVteG0yLTRSeW9KOEV1eENIRHFSbWlFajc1bXU?oc=5",
+      "featured": false
+    },
+    {
+      "title": "Longtime Davenport Chinese restaurant to close after 35 years - The Quad-City Times",
+      "city": "Davenport",
+      "category": "Restaurant",
+      "status": "Update",
+      "date": "Nov 20, 2026",
+      "summary": "Longtime Davenport Chinese restaurant to close after 35 years The Quad-City Times",
+      "source": "The Quad-City Times",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWlZaVXpzVzBaY2JPN0o5WExuVmJLdDlkLTB2SE9tRnJqMEJZRzNNNEpKM0hSN1M3d25QUXIxa1Q5dnM3c1NKNUloVU45X2s4NldjUFBvV3hYODNZQjF1dnBydDZXYjJ1VTdWWTJnejkzb0U2VmFZWW1IY1BLWGx5azgwQUd5NTRXTEZWaE1xSWJSSWpNRTVoSHZiNGZXUFZEV00zeGJIV2o?oc=5",
       "featured": false
     },
     {
@@ -207,42 +195,6 @@
       "featured": false
     },
     {
-      "title": "John Deere Foundation Commits $1 Million to Housing in Davenport - John Deere",
-      "city": "Davenport",
-      "category": "Housing",
-      "status": "Update",
-      "date": "Sep 08, 2026",
-      "summary": "John Deere Foundation Commits $1 Million to Housing in Davenport John Deere",
-      "source": "John Deere",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NSTJ5WGFDMGNHS3FyRU0yVy1hVmRjSVg4Z1JOWjlUcHB0dzgza1Zlb1lhQmtZZzkyamNTMGFNcnVSSElSNWpUSTdjM3k5Ukl6bTluS1hhbHVpa2w3YkhwYmVteG0yLTRSeW9KOEV1eENIRHFSbWlFajc1bXU?oc=5",
-      "featured": false
-    },
-    {
-      "title": "2026 Construction Season - City of Davenport",
-      "city": "Davenport",
-      "category": "Development",
-      "status": "Update",
-      "date": "May 15, 2026",
-      "summary": "2026 Construction Season City of Davenport",
-      "source": "City of Davenport",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeXJHa2tNcEREVjhiNnBIZXBkWHJJTXRPcjROTzRhR3lmQnRRUnpkbUZKRnZUcFotSmhhVjgtZlVYWV8tenJYOTUzallVc0JDNzRESDVidjhFUUZkZEpCb3kzQWh3XzBtaHp2a213STc1aDBwdDZJX1paSkxjU1ZoTTk5ZmRUMlY0VV9NVXlxYjI0YzFNdERTN2NUUzVrOEZhRW9RTTRxM0lrWFRQTlQxVDRGeDhLYW9wR0prV3UxNkJQandx?oc=5",
-      "featured": false
-    },
-    {
-      "title": "Jersey Shore University Medical Center Foundation Names Keely Davenport as Executive Director of Development - Hackensack Meridian Health",
-      "city": "Davenport",
-      "category": "Development",
-      "status": "Update",
-      "date": "Oct 27, 2026",
-      "summary": "Jersey Shore University Medical Center Foundation Names Keely Davenport as Executive Director of Development Hackensack Meridian Health",
-      "source": "Hackensack Meridian Health",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSkRjR2k5bkdUYnBQWng3c19TUFp4SC1wMUZTWk5wQTV2eG1kcGhLOVF6dmJrMzgyQ0R2dG1YZTkxY2VhUVR2S0pwcFRYRTRTOG90OXJqSnF4ZXBGNWlFcDNfVFltWmdoV2hjX0t1bzI2TDFORTB6Ri1CdlRfanpaZDk2M3hGbl9ZeW9KYjNqMDR0S3drbE40LXBCTDNmRmNUSFVHd1hTYlM0dHFOOXhyWXRtMEtWWGZNSjVEYUNyV2hGem5wX3psX1pCWHJLeDNZ?oc=5",
-      "featured": false
-    },
-    {
       "title": "New $10 million grant aims to protect Lake Wales Ridge from development - Tampa Bay 28",
       "city": "Lake Wales",
       "category": "Development",
@@ -252,18 +204,6 @@
       "source": "Tampa Bay 28",
       "image": "",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPT0FxcDQycTBSQ01wUlhCck93UWFFdUhjVkstTVIwM1YyVVhjazVJMzNXQXY5V3RSTGFuQWtMamZfY0ZNRThBdXdlV3VYYUk3Ulg5bDZLUkVPUFh0eFREX25QMHZwU2FIOFVwOEp4dHJhRHFLSEs2dG12cEZZVm14WUh4WS1qN3R6QTNoYjFSUlVINUVSb2swLUZtYmRYbFVWYlRLMk9hSl9rb3oxSkdXWmZuVHp4WXM3cTRuczJUck94RzBWRmZrUm1WbEFWLVU?oc=5",
-      "featured": false
-    },
-    {
-      "title": "New $15.4M affordable housing complex opens in northwest Davenport - WVIK, Quad Cities NPR",
-      "city": "Davenport",
-      "category": "Housing",
-      "status": "Update",
-      "date": "Oct 28, 2026",
-      "summary": "New $15.4M affordable housing complex opens in northwest Davenport WVIK, Quad Cities NPR",
-      "source": "WVIK, Quad Cities NPR",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVWxNbDlUWVhNQnF4RmQ0MERUdlJ0ZjRTRm1hWEotbFhudlhIVWVlQ3k3RUFsaVA4OUlmUVBzc3RVRVpZY3N1dG1hVi1vdklGWV9LN1ROQjRvTzkweUFiUGI5bGc0QTdfUE5sUXpRMWlEQmVuZ05qU01wMlJ3U1dPdWNCT3lqLVRzRGs1LWVwQVNvM2QtbGRQd2VDbEpJWEFlNkdfMEhBSHVfbGVXMEVBOXlJLTQ?oc=5",
       "featured": false
     },
     {
@@ -291,15 +231,51 @@
       "featured": false
     },
     {
-      "title": "New housing development aims to help homeless people in Davenport - KWQC",
+      "title": "Davenport Hotel hiring for over 100 positions across five Spokane locations - NonStop Local KHQ",
+      "city": "Davenport",
+      "category": "Hotel",
+      "status": "Update",
+      "date": "Nov 04, 2026",
+      "summary": "Davenport Hotel hiring for over 100 positions across five Spokane locations NonStop Local KHQ",
+      "source": "NonStop Local KHQ",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcTg3RTFVWHFmLU9kUmNzdEc1SkxkUWZyOEdQUVdFRVhKdl9NY0VEMGpuWjhoOFNGOG5CeVpoU2JzMTZGal9VRzd1Q1hoRExuS0hmYk1PdHp2WVJIQXl3TjNleko0eElyU0ExZERPc0FtVTVhX3huZGxORWpVZnhVdUpnNkNVQ0ZqMGdrVHloRTAwWUItOFJxbDRzVFU4djVxbEhVMmVaNkpreTFUX0J1SEI4eU5sVXg5NEV6UXJhcVRhdHhfQUM2dko5TkJKSVJXeFRUMFhzX0pXYlFDUnc?oc=5",
+      "featured": false
+    },
+    {
+      "title": "Jersey Shore University Medical Center Foundation Names Keely Davenport as Executive Director of Development - Hackensack Meridian Health",
+      "city": "Davenport",
+      "category": "Development",
+      "status": "Update",
+      "date": "Oct 27, 2026",
+      "summary": "Jersey Shore University Medical Center Foundation Names Keely Davenport as Executive Director of Development Hackensack Meridian Health",
+      "source": "Hackensack Meridian Health",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSkRjR2k5bkdUYnBQWng3c19TUFp4SC1wMUZTWk5wQTV2eG1kcGhLOVF6dmJrMzgyQ0R2dG1YZTkxY2VhUVR2S0pwcFRYRTRTOG90OXJqSnF4ZXBGNWlFcDNfVFltWmdoV2hjX0t1bzI2TDFORTB6Ri1CdlRfanpaZDk2M3hGbl9ZeW9KYjNqMDR0S3drbE40LXBCTDNmRmNUSFVHd1hTYlM0dHFOOXhyWXRtMEtWWGZNSjVEYUNyV2hGem5wX3psX1pCWHJLeDNZ?oc=5",
+      "featured": false
+    },
+    {
+      "title": "New $15.4M affordable housing complex opens in northwest Davenport - WVIK, Quad Cities NPR",
       "city": "Davenport",
       "category": "Housing",
       "status": "Update",
-      "date": "Jul 15, 2026",
-      "summary": "New housing development aims to help homeless people in Davenport KWQC",
-      "source": "KWQC",
+      "date": "Oct 28, 2026",
+      "summary": "New $15.4M affordable housing complex opens in northwest Davenport WVIK, Quad Cities NPR",
+      "source": "WVIK, Quad Cities NPR",
       "image": "",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbWJmeGJ2anJicXhoTmlZSFlfNEFqc2p2c1lWQVJPVGRLWm1LVnE1YmJIUDkwT1NtVGM1SFQtR3ExQUdFTXF0WFUzUE1ibmNsWVBqMTJMOTNoSzdJZGV6UGtRNTdaTjFySHZ4OGh4WHhxZTdYQWp6elhoYUl5aUQ4bElfVVB3U0tiOWJ3VnVZNE4zV3ZxNC000gGrAUFVX3lxTE1Fd2FpY0VYb0g4V1BWZGk2dUt0T0M5ejA0RjRfdjBXM2IyYVQ5V29UTFJqaHQ2NE1NT2xNYXNHNEF6NHZwVnBkV1dzN1NpNlZGTkdVYjBzZ09CajQzZWhzdFBIbGxFbVFZc3hWajlrS05rUHktZkJCcmhIaWp6QklBOExSNHhVUXBESW5INkhzZ3NBZFNmVkhmTXIzZURLUG9DcmRPQ2FGUW8xaw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVWxNbDlUWVhNQnF4RmQ0MERUdlJ0ZjRTRm1hWEotbFhudlhIVWVlQ3k3RUFsaVA4OUlmUVBzc3RVRVpZY3N1dG1hVi1vdklGWV9LN1ROQjRvTzkweUFiUGI5bGc0QTdfUE5sUXpRMWlEQmVuZ05qU01wMlJ3U1dPdWNCT3lqLVRzRGs1LWVwQVNvM2QtbGRQd2VDbEpJWEFlNkdfMEhBSHVfbGVXMEVBOXlJLTQ?oc=5",
+      "featured": false
+    },
+    {
+      "title": "Timber Ridge Apartments senior housing dedicated in Davenport - OurQuadCities",
+      "city": "Davenport",
+      "category": "Housing",
+      "status": "Update",
+      "date": "Oct 28, 2026",
+      "summary": "Timber Ridge Apartments senior housing dedicated in Davenport OurQuadCities",
+      "source": "OurQuadCities",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQVdwMEk2WURpUjdTZ3pzUTBhLVA5dHRFUHBzNjdwVVpkM3JSTVFhZDJhNnVUZ0lLSjMtSURlVWVFaE9pdFBsU1ByQ2lPd0FLeXJveDJ5Uk5mWnVWcEhMN0poQ1BpTmFDdkVfRk80QnUxdE9vMktfRElJMUhRUVRrWmlZbmVfQmRIcUF4OGVaSkx3eGktVkVUaERnRXpscVhsNVZwdU9vbWJoRzdO0gGyAUFVX3lxTFBWS2Y5SE1MZ2pJckVSckZ3LWdoQnlQWE9kQjBEeUVWYl9YQ2R6dlAyYThZNlJqSW96R2djQ3dUU29oczFfYzZVaEJMUEpfUW9RNjB4OFV0V1lOMFFENFRxZjZlTVA3NmJtUEpZc3c2M1lNcjAyU1Q1cEZKb3pKRkJIWUpSNV8xa1ZnYkhKZTNKRXN4a2x0T1U4MVRnMFVDWk5KLXhSdVIxYXhpa01XT196aUE?oc=5",
       "featured": false
     },
     {
@@ -327,15 +303,15 @@
       "featured": false
     },
     {
-      "title": "Polk County Public Schools Approves High School Rezoning - LkldNow",
-      "city": "Polk County",
+      "title": "Polk school district plans meetings on rezoning of middle schools - Lakeland Ledger",
+      "city": "Lakeland",
       "category": "Community",
       "status": "Coming Soon",
-      "date": "Jan 28, 2026",
-      "summary": "Polk County Public Schools Approves High School Rezoning LkldNow",
-      "source": "LkldNow",
+      "date": "Oct 13, 2026",
+      "summary": "Polk school district plans meetings on rezoning of middle schools Lakeland Ledger",
+      "source": "Lakeland Ledger",
       "image": "",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR0lwMTJ5SVFWWXc4N2hfeVJ2S3ZlUFJjbTZydk5USmxJQTlkTW5qMkx4VThhX3JhY2o1cGdXX3ZreFBCY2diM1duN01GbzlfQkZrNC1QM2NNZ2U0eUJDWjNFUzFoWWVHeENwcTI4X284QWgyeXBSdVM3Ql9pRVBnaG9sc0JaZzhE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOX1pzWEo3Q2tITlZBU0g0TEVISHZuLUVWYnp6MlV5UnBfdjNwdGx4OWpGTUUyN0JhYXc2UXN1eWdVU3RzN0hKWHlUSEVBRzAzd0JTZEVOYkl3SGJuSG1Xa0hjaEJLRkEzN0JfeUdyVDI0bk5SaWt4dFJxUHJpMzZYUmpCYlcxc1M4TjUybjZId0wxWkxBQk9sY0plQWxPMzBHc1dpY0FfWXNUNVB2WlJoQVg0TmVHeXIxY25BUmFxZE0xVW9sMElzNllndkx3SHB3ak5YQ1hoakNHV0U3bXVUSHFRTjBMLUFRVkNzWjVB?oc=5",
       "featured": false
     },
     {
@@ -351,15 +327,15 @@
       "featured": false
     },
     {
-      "title": "Polk school district plans meetings on rezoning of middle schools - Lakeland Ledger",
-      "city": "Lakeland",
+      "title": "Polk County Public Schools Approves High School Rezoning - LkldNow",
+      "city": "Polk County",
       "category": "Community",
       "status": "Coming Soon",
-      "date": "Oct 13, 2026",
-      "summary": "Polk school district plans meetings on rezoning of middle schools Lakeland Ledger",
-      "source": "Lakeland Ledger",
+      "date": "Jan 28, 2026",
+      "summary": "Polk County Public Schools Approves High School Rezoning LkldNow",
+      "source": "LkldNow",
       "image": "",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOX1pzWEo3Q2tITlZBU0g0TEVISHZuLUVWYnp6MlV5UnBfdjNwdGx4OWpGTUUyN0JhYXc2UXN1eWdVU3RzN0hKWHlUSEVBRzAzd0JTZEVOYkl3SGJuSG1Xa0hjaEJLRkEzN0JfeUdyVDI0bk5SaWt4dFJxUHJpMzZYUmpCYlcxc1M4TjUybjZId0wxWkxBQk9sY0plQWxPMzBHc1dpY0FfWXNUNVB2WlJoQVg0TmVHeXIxY25BUmFxZE0xVW9sMElzNllndkx3SHB3ak5YQ1hoakNHV0U3bXVUSHFRTjBMLUFRVkNzWjVB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR0lwMTJ5SVFWWXc4N2hfeVJ2S3ZlUFJjbTZydk5USmxJQTlkTW5qMkx4VThhX3JhY2o1cGdXX3ZreFBCY2diM1duN01GbzlfQkZrNC1QM2NNZ2U0eUJDWjNFUzFoWWVHeENwcTI4X284QWgyeXBSdVM3Ql9pRVBnaG9sc0JaZzhE?oc=5",
       "featured": false
     },
     {
@@ -375,6 +351,18 @@
       "featured": false
     },
     {
+      "title": "PCPS Preparing for High School Rezoning - Polk County Public Schools",
+      "city": "Polk County",
+      "category": "Community",
+      "status": "Coming Soon",
+      "date": "Aug 01, 2025",
+      "summary": "PCPS Preparing for High School Rezoning Polk County Public Schools",
+      "source": "Polk County Public Schools",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xZEZoUEw5LU0wc1RsVm5kLTNJWHIzOFpROHh0eFQ2OEJOQ1R4LVYwajB0U0NVYVB3UlM3QkVvcUI5TnphZi1UYjl2MW5Pdm1jY3JBUGhBb1BzWDg1TVV2RFRmdmpjRG1GajB5MVllZFRQMk1ERTliYmEtVjJ6QQ?oc=5",
+      "featured": false
+    },
+    {
       "title": "Polk County Planning Board Rejects Vacation Rental Proposal Despite Property Rights Arguments - Substack",
       "city": "Polk County",
       "category": "Development",
@@ -384,30 +372,6 @@
       "source": "Substack",
       "image": "",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS3NMZ3d4LVoxYlRvSlpibU9oZFBKcFJPODc4RUZUTi11V2NxMDQwM2FnbHZyS3NiOGo5Ynk0cXNTUzhTQWFkeXpORkNyd093dGFOVV9jeXpfMlppeHZuMUUyT1praDRpSWJkR183Xzg5SnF1bmlUc0NxMUxkXy1PTGhvNzlBVC1GODJZQ2xLd2lLekVjb2Q0b056amdxMWh1aTNVU2dJV1RkRnpLWldYOWVpU3BiRVU?oc=5",
-      "featured": false
-    },
-    {
-      "title": "Development eyed for 52 acres near Polk City’s Green Swamp - TBBW",
-      "city": "Polk City",
-      "category": "Development",
-      "status": "Update",
-      "date": "May 19, 2026",
-      "summary": "Development eyed for 52 acres near Polk City’s Green Swamp TBBW",
-      "source": "TBBW",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5icmc0TVBTMVFNUDN2QjJ2UTByemFQWWdvbkNVYV9laGRlX1piNVl6Umhxcmo2aGxPN3hISk5IdDBoek9JMmlrazF1QjJwUDBpNnhaYlR0MUN5ckFKZ3ZmNENDbG80UzZ6NlFnZkV6V1VCOUk?oc=5",
-      "featured": false
-    },
-    {
-      "title": "Adam Jarchow Accuses Polk County Of Misleading Officials On Zoning Changes - DrydenWire.com",
-      "city": "Polk County",
-      "category": "Development",
-      "status": "Update",
-      "date": "Jan 27, 2026",
-      "summary": "Adam Jarchow Accuses Polk County Of Misleading Officials On Zoning Changes DrydenWire.com",
-      "source": "DrydenWire.com",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM1B4UE8zbW9wZUV4cFl6dzNyXzBjYlc3LS14cW81WHhzaVVHRVR3eDVsWGw5b1VRUjRJWk9BQmxhUEo4ZElnMm04NHRrU1d6MzVXRG04NkdJNFFqYmIwMjZsMlJ6VjVqLVZrc0dVRGN4Rk5OMFdHZUM1R1hpQzRhQVVDb1VYLVp2QTFmVTdTa3VXWlEwWUc5X0c4UGkzNHptZ0xJRklR?oc=5",
       "featured": false
     },
     {
@@ -423,15 +387,15 @@
       "featured": false
     },
     {
-      "title": "PCPS Preparing for High School Rezoning - Polk County Public Schools",
+      "title": "Zoning shakeup coming to Polk County high schools. Here’s how you can weigh in - FOX 13 Tampa Bay",
       "city": "Polk County",
       "category": "Community",
-      "status": "Coming Soon",
-      "date": "Aug 01, 2025",
-      "summary": "PCPS Preparing for High School Rezoning Polk County Public Schools",
-      "source": "Polk County Public Schools",
+      "status": "Update",
+      "date": "Aug 28, 2025",
+      "summary": "Zoning shakeup coming to Polk County high schools. Here’s how you can weigh in FOX 13 Tampa Bay",
+      "source": "FOX 13 Tampa Bay",
       "image": "",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xZEZoUEw5LU0wc1RsVm5kLTNJWHIzOFpROHh0eFQ2OEJOQ1R4LVYwajB0U0NVYVB3UlM3QkVvcUI5TnphZi1UYjl2MW5Pdm1jY3JBUGhBb1BzWDg1TVV2RFRmdmpjRG1GajB5MVllZFRQMk1ERTliYmEtVjJ6QQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb3hOa3k0M3ZtU1ZjbkRxNm9DSW1aWkpSR3hWZEttUlItOHZCaUF6MDdFd1J2ZlVNTFF2WHZpb1RDa0xhMmE0X3RMNDBlR3hzdXFxdVNXTnZsZzdKUmhOMFFjVGswWjlwRFFacjRCR2FlSXp1ZnR2UEhLTzAwQ3hzcS11QUNDcU5Tb1ZDZlpqSy1vUVBXSEZBa0VJN3NhTnFkTG1B0gGoAUFVX3lxTFB5OTc4X0RfUkNDMHFjYWlaWXVtNENSTlhDQzFndzR6MGNXYVYtdUJkcUx5V09PdTl3TndDOEVYQXNacGdwMUVSdzBvRHVvSV90bVp6MnVGWGE2WjU4QlBIeUVrU1RqVjRVX1RGUWg2QlFVWERqQ1dNcVRwNDJuT2QzazZ3WGtJQkM2aXRaRWJWSV91d3RYR0Mzb3AycTdubW4xei1VOHE1Vw?oc=5",
       "featured": false
     },
     {
@@ -447,15 +411,15 @@
       "featured": false
     },
     {
-      "title": "Zoning shakeup coming to Polk County high schools. Here’s how you can weigh in - FOX 13 Tampa Bay",
+      "title": "Virtual town hall for parents to learn about Polk County high school rezoning proposal - FOX 13 Tampa Bay",
       "city": "Polk County",
       "category": "Community",
-      "status": "Update",
-      "date": "Aug 28, 2025",
-      "summary": "Zoning shakeup coming to Polk County high schools. Here’s how you can weigh in FOX 13 Tampa Bay",
+      "status": "Coming Soon",
+      "date": "Oct 02, 2025",
+      "summary": "Virtual town hall for parents to learn about Polk County high school rezoning proposal FOX 13 Tampa Bay",
       "source": "FOX 13 Tampa Bay",
       "image": "",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb3hOa3k0M3ZtU1ZjbkRxNm9DSW1aWkpSR3hWZEttUlItOHZCaUF6MDdFd1J2ZlVNTFF2WHZpb1RDa0xhMmE0X3RMNDBlR3hzdXFxdVNXTnZsZzdKUmhOMFFjVGswWjlwRFFacjRCR2FlSXp1ZnR2UEhLTzAwQ3hzcS11QUNDcU5Tb1ZDZlpqSy1vUVBXSEZBa0VJN3NhTnFkTG1B0gGoAUFVX3lxTFB5OTc4X0RfUkNDMHFjYWlaWXVtNENSTlhDQzFndzR6MGNXYVYtdUJkcUx5V09PdTl3TndDOEVYQXNacGdwMUVSdzBvRHVvSV90bVp6MnVGWGE2WjU4QlBIeUVrU1RqVjRVX1RGUWg2QlFVWERqQ1dNcVRwNDJuT2QzazZ3WGtJQkM2aXRaRWJWSV91d3RYR0Mzb3AycTdubW4xei1VOHE1Vw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVmVqT19xeG1RUWxvbUFsaGFjVnVSTUZlREFRTXZVMTlESnVDay1rS1BhcVpNU1ZndjJXZ0RmUTlZUmRFbDVaQ0wtVTZJRF9OcmdUaTU5MEltaWpWdnZRcE1JQUlDUkNJaU5XTk9vOFdOQ2xkVmRRaU9kVjFacmVPbmd2VnNNZGJFeWZxeXZ5UzkzOHpVTV9KSHdLUWN3NHRqYkxLR2wtVUt3WlVQbEZ4TzZPZUgyQdIBuwFBVV95cUxQbmFhQlFkXzBLTGF0c2NNRjRPaXRIMXctUjdhZVdNVUoydUtpdDE1Q3V5SHh0Z29Pb0hRQ3hFWWIxampkaHpKUUh1R1ZGT3pXeWRwTmprendJYS1JQ2ptc0E2R3d1UFJmNmxMSWJaSTJiZkdYdUJuaV8xZEZtaVBQaVRydlRvaW9SekhYbVhYRjlSZ1JZdHlrZkUwOWhkeXdFdU54YlNVTS1UeUtNQ0t0SDFkYVN5eVdiMTRn?oc=5",
       "featured": false
     },
     {
@@ -471,6 +435,42 @@
       "featured": false
     },
     {
+      "title": "Adam Jarchow Accuses Polk County Of Misleading Officials On Zoning Changes - DrydenWire.com",
+      "city": "Polk County",
+      "category": "Development",
+      "status": "Update",
+      "date": "Jan 27, 2026",
+      "summary": "Adam Jarchow Accuses Polk County Of Misleading Officials On Zoning Changes DrydenWire.com",
+      "source": "DrydenWire.com",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM1B4UE8zbW9wZUV4cFl6dzNyXzBjYlc3LS14cW81WHhzaVVHRVR3eDVsWGw5b1VRUjRJWk9BQmxhUEo4ZElnMm04NHRrU1d6MzVXRG04NkdJNFFqYmIwMjZsMlJ6VjVqLVZrc0dVRGN4Rk5OMFdHZUM1R1hpQzRhQVVDb1VYLVp2QTFmVTdTa3VXWlEwWUc5X0c4UGkzNHptZ0xJRklR?oc=5",
+      "featured": false
+    },
+    {
+      "title": "Development eyed for 52 acres near Polk City’s Green Swamp - TBBW",
+      "city": "Polk City",
+      "category": "Development",
+      "status": "Update",
+      "date": "May 19, 2026",
+      "summary": "Development eyed for 52 acres near Polk City’s Green Swamp TBBW",
+      "source": "TBBW",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5icmc0TVBTMVFNUDN2QjJ2UTByemFQWWdvbkNVYV9laGRlX1piNVl6Umhxcmo2aGxPN3hISk5IdDBoek9JMmlrazF1QjJwUDBpNnhaYlR0MUN5ckFKZ3ZmNENDbG80UzZ6NlFnZkV6V1VCOUk?oc=5",
+      "featured": false
+    },
+    {
+      "title": "Polk County Schools is looking at high school rezoning options - Tampa Bay 28",
+      "city": "Polk County",
+      "category": "Community",
+      "status": "Coming Soon",
+      "date": "Aug 04, 2025",
+      "summary": "Polk County Schools is looking at high school rezoning options Tampa Bay 28",
+      "source": "Tampa Bay 28",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVW9Za05yX19aVFZWR3ItQ2xHM3ZRRHhLZ1kyQ0V4ZjI0a0VxVXExcEFCMVg3aWNzMmNTSzAtV0tTSDUwUmI3M3pPODVScVdpbkxETFJlMVZCbGUwRWxSLU5Qa1lNRktYZE1hY2FUekY3QnFRQW1rd0ZRNVc4X3BPdUVyVm5zaDdBbHdQc1Vrd2VTUWs4d3B2TWd3dG5IOHJud1MzR3Zuel95QQ?oc=5",
+      "featured": false
+    },
+    {
       "title": "What's new and coming soon to Lakeland - 6AM City",
       "city": "Lakeland",
       "category": "Development",
@@ -483,18 +483,6 @@
       "featured": false
     },
     {
-      "title": "3 New & Coming Soon Polk County Restaurants - Business Debut",
-      "city": "Polk County",
-      "category": "Restaurant",
-      "status": "Coming Soon",
-      "date": "Nov 10, 2026",
-      "summary": "3 New & Coming Soon Polk County Restaurants Business Debut",
-      "source": "Business Debut",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XNzZuc2psTWVVWmdFLWRsdzAwNUhMeFJ2VGxELWpBVThNVFdidjRXajJQTk94TTVvTUlIUDhWeXRIVVBEallnM21kRktjbkxMc3B6d2lzRk4xOEEtQWNmMjQwam4yVXdWNTNQSThWQjdfR2tHNjRac2tfZGE?oc=5",
-      "featured": false
-    },
-    {
       "title": "A Look at 3 Restaurants Coming Soon in Polk County - Business Debut",
       "city": "Polk County",
       "category": "Restaurant",
@@ -504,6 +492,18 @@
       "source": "Business Debut",
       "image": "",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdTJsVzZWUHFtczVhYUVxUl9oYWVOclJDc1JSLThkVlRPYnVGWWlqd29rMVV4YS1sTTNvU3VGS3YtYm1wNGJuU0JZMTFESFBlZ0c2NlR6YkJzRzFjMDZ1Nlp0b1pQUlZnclRMNGE2LWRlSjlnVG8zU1hSdENxUDNnRnoxOG05UmR1?oc=5",
+      "featured": false
+    },
+    {
+      "title": "3 New & Coming Soon Polk County Restaurants - Business Debut",
+      "city": "Polk County",
+      "category": "Restaurant",
+      "status": "Coming Soon",
+      "date": "Nov 10, 2026",
+      "summary": "3 New & Coming Soon Polk County Restaurants Business Debut",
+      "source": "Business Debut",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XNzZuc2psTWVVWmdFLWRsdzAwNUhMeFJ2VGxELWpBVThNVFdidjRXajJQTk94TTVvTUlIUDhWeXRIVVBEallnM21kRktjbkxMc3B6d2lzRk4xOEEtQWNmMjQwam4yVXdWNTNQSThWQjdfR2tHNjRac2tfZGE?oc=5",
       "featured": false
     },
     {
@@ -603,18 +603,6 @@
       "featured": false
     },
     {
-      "title": "Lakeland Park Center brings new shops, 200+ jobs to Polk County - 83 Degrees Media",
-      "city": "Lakeland",
-      "category": "Community",
-      "status": "Update",
-      "date": "Sep 25, 2025",
-      "summary": "Lakeland Park Center brings new shops, 200+ jobs to Polk County 83 Degrees Media",
-      "source": "83 Degrees Media",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5NmpuQ1FfVE1nRkNFSjJuaHkwbUp4b2J0dzg3TDNlLXl5TXI5djhPOE1na01heXIxdEswODk4eE0zRkdjSjQ0MjJhaGRUMHJCaGJ1Vg?oc=5",
-      "featured": false
-    },
-    {
       "title": "Downtown Lakeland burger shop coming soon with nod to one of Polk's most influential musicians - Lakeland Ledger",
       "city": "Lakeland",
       "category": "Development",
@@ -624,6 +612,18 @@
       "source": "Lakeland Ledger",
       "image": "",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSUprMDFHdDNvQnlTc0Z6QXp2REEwSUg0WHA1Z19hdGtVRjNBSTlqMEtaOV85T05ZM0RuQWdWYmVqTkcwcjZBWkVlVndCX1VwTDhJYzJMRzNlMlBBSUwxR0lxZEQ2TktiQ0xYc09tbzJveDhEcEtvQ0M4Z044d2d5bmc4R1pNT2VOZXRGVjBxalJwZXhpZzUxSlVBc0t3cFNWazZ0WVFDNmthRDVaY1h6SmlXbC1RLUpmSldCTEozd1pwNHgxaWQzbkNjdFpRMXh3SkVORVdSSEFldmRJNmdRbg?oc=5",
+      "featured": false
+    },
+    {
+      "title": "Iron Oak Social Opening in Winter Haven With Golf Simulators, Bar - Business Debut",
+      "city": "Winter Haven",
+      "category": "Development",
+      "status": "Grand Opening",
+      "date": "Nov 10, 2026",
+      "summary": "Iron Oak Social Opening in Winter Haven With Golf Simulators, Bar Business Debut",
+      "source": "Business Debut",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOanJEOWhIc3hfVW0xTEdYNUZvNTdqY190X1A4d0dRV211LXI5UG1qalY1a09KZU9wS3dkS1YtN0xHNEc5MHpmbENPS3QzNmFNVGFRbDJOM0lwVzB0aE9xODFFT0V2ajBJOHJOWlJzLUN6RjV6aEIyQXc1NjZjUmpUampQZW05a0cwZXY5Mmg1Z0FNcDFWZGc0TzV1Yw?oc=5",
       "featured": false
     },
     {
@@ -651,18 +651,6 @@
       "featured": false
     },
     {
-      "title": "Hillpointe Celebrates Grand Opening of Pointe Grand Champions Village in Davenport Florida - Yield PRO",
-      "city": "Davenport",
-      "category": "Housing",
-      "status": "Grand Opening",
-      "date": "Nov 18, 2026",
-      "summary": "Hillpointe Celebrates Grand Opening of Pointe Grand Champions Village in Davenport Florida Yield PRO",
-      "source": "Yield PRO",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GMVFCOHVFX1oxMHRQNmpDMTRwdTlpdGhTcFltbWMxWmVubDFfN255ODNUQ1FfRnBNSDdhSkJVdUZJeDVNbXE5cGp0ckY2UURPSDZiSFhWLU9VM2tSVzJCZHg0bk5Vc2s3UkwtXw?oc=5",
-      "featured": false
-    },
-    {
       "title": "Publix opens new store in Winter Haven, Florida - Publix",
       "city": "Winter Haven",
       "category": "Retail",
@@ -687,6 +675,18 @@
       "featured": false
     },
     {
+      "title": "Hillpointe Celebrates Grand Opening of Pointe Grand Champions Village in Davenport Florida - Yield PRO",
+      "city": "Davenport",
+      "category": "Housing",
+      "status": "Grand Opening",
+      "date": "Nov 18, 2026",
+      "summary": "Hillpointe Celebrates Grand Opening of Pointe Grand Champions Village in Davenport Florida Yield PRO",
+      "source": "Yield PRO",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GMVFCOHVFX1oxMHRQNmpDMTRwdTlpdGhTcFltbWMxWmVubDFfN255ODNUQ1FfRnBNSDdhSkJVdUZJeDVNbXE5cGp0ckY2UURPSDZiSFhWLU9VM2tSVzJCZHg0bk5Vc2s3UkwtXw?oc=5",
+      "featured": false
+    },
+    {
       "title": "New and improved Redstone Room now open at Common Chord, Davenport - WVIK, Quad Cities NPR",
       "city": "Davenport",
       "category": "Development",
@@ -707,7 +707,7 @@
       "summary": "KidStrong Davenport hosts grand opening with free mini classes Saturday KWQC",
       "source": "KWQC",
       "image": "",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR0ttSVMxaXIzTnZXVGJNNERET3F5cWpwRmlOOTVsQjlXdktCZGV4bDFGRURoNEZaMjY1ZUphVFk0NUxEaUpaeXdvVWF2RDNxNy1HT1FRc3Rzem4tcGRibmNHcklRTC1lWlpDZ1JiWkJzcW5CRFo5R3JHNU9Vc2VpUWRrS1Y0VXl3U0h0NHpGdkdOM2NVRmI2LWZ4b19oeTk1Q0t0UGpIcmVERWpBTVF3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObFRsZ0wtenl6QldPOHVMR053TnB5YTBmMEUzN0U1TUhTUXdrYUhlNThnZHQydFEzSGhUeHlyVFk4OW1aX0RDVklkSjlMSmR3TUc2TlpCS1JPZ191ZENTLTNTOE5YbE1SeGZFcENOblc2bmhHUG5JTURFaGNWSTB5NjktR2tKckZqSUVXODRYSTFhQ0I1aE80SGR4R2xFZ1l2WnhmYkMxVdIBuwFBVV95cUxPZ1g3MTVZdlZjTEhKcThqcDNJUjYyU0RBelluRmlVd2J4TXVIdTc2OWNhOWlkU3ROOWVLak55NFhoZ1F5TXc5ZE9QRlZqRFZ1Y0J0Y2x1UU1MMDNxRENuYWNLdS1zejM1VHB6dF84M0Q4TDcxVkdDYkhKb00wWWRyT0c4WnNaUGVVUTFfNGVROEFhLWtVV3Ewb1JaQ0pzUUJBTktDTU82U1BpcTZwcExvejBIb0lOSlhoNkNN?oc=5",
       "featured": false
     },
     {
@@ -831,18 +831,6 @@
       "featured": false
     },
     {
-      "title": "St. Paul Christmas Hamper registration and donations now open - LakelandToday.ca",
-      "city": "Lakeland",
-      "category": "Development",
-      "status": "Grand Opening",
-      "date": "Nov 20, 2026",
-      "summary": "St. Paul Christmas Hamper registration and donations now open LakelandToday.ca",
-      "source": "LakelandToday.ca",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdlBqb1NrRENoLU0tdkRLaElNZ3U2UzU4blp0ODdiX01oRV9BMnl6ajJTWThLel83eGE3LUswTWh0VlpVS01pXzF3THVTcV93eURIY2l4b1JxNTB2NktYWmRURjViY3BmMThna3ZBcGtVd3l4dS1qd1FEMG5nUnZxZFhIQ1NjZFNEekpNbG94MFZ3WEdsbjNIVDkwX0xIQ1kycml4V0lWX1NrZkltZzZGRw?oc=5",
-      "featured": false
-    },
-    {
       "title": "New Lakeland Animal Hospital Now Open - Lakeland Currents",
       "city": "Lakeland",
       "category": "Development",
@@ -852,6 +840,18 @@
       "source": "Lakeland Currents",
       "image": "",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RR1J3TEFVUWN1TUw1U2paRUFiZzVsWVR3cHBvbHZxVUFOZXhUVWxESk1sNmdmNUdVbm1UTkdQWDhEOTdfT0tsTFFFeGFYWkRLTmZ0aWthenNwQlpuenVsZDlzU0tBWHF6RXZlT0dsWXUzWHhlT1E?oc=5",
+      "featured": false
+    },
+    {
+      "title": "St. Paul Christmas Hamper registration and donations now open - LakelandToday.ca",
+      "city": "Lakeland",
+      "category": "Development",
+      "status": "Grand Opening",
+      "date": "Nov 20, 2026",
+      "summary": "St. Paul Christmas Hamper registration and donations now open LakelandToday.ca",
+      "source": "LakelandToday.ca",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdlBqb1NrRENoLU0tdkRLaElNZ3U2UzU4blp0ODdiX01oRV9BMnl6ajJTWThLel83eGE3LUswTWh0VlpVS01pXzF3THVTcV93eURIY2l4b1JxNTB2NktYWmRURjViY3BmMThna3ZBcGtVd3l4dS1qd1FEMG5nUnZxZFhIQ1NjZFNEekpNbG94MFZ3WEdsbjNIVDkwX0xIQ1kycml4V0lWX1NrZkltZzZGRw?oc=5",
       "featured": false
     },
     {
@@ -903,18 +903,6 @@
       "featured": false
     },
     {
-      "title": "National-brand restaurants and stores coming to north Bartow - Lakeland Ledger",
-      "city": "Bartow",
-      "category": "Restaurant",
-      "status": "Update",
-      "date": "Nov 17, 2026",
-      "summary": "National-brand restaurants and stores coming to north Bartow Lakeland Ledger",
-      "source": "Lakeland Ledger",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQm5GZEYwTGUtSkhaT1pnYU0yMFBUclFRdnNRWnlXOVdtd2YzZVBVMjBObHZaZUdwT0JJXzYxVW1qZmlXRTRLZ1hQbk5IMG5NMnUzQUhyRlBjZ0xsMHVhU2Q2Zk1FVGZqSXMzNUk1QTNHRlBLbXp0TGRxOEdMbGdrVmxuZlExeFF1cXZDQ3pYU2ZHNlpYQ3g3RUtjME9scHJWaFJJbXhSdEFPcGxTUEpLdGswMzhhcmF1anRGRGczVkc1MVVoMVlmQQ?oc=5",
-      "featured": false
-    },
-    {
       "title": "641 homes planned near Kathleen in Fox Branch Ranch development - Lakeland Ledger",
       "city": "Lakeland",
       "category": "Housing",
@@ -924,6 +912,18 @@
       "source": "Lakeland Ledger",
       "image": "",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcWZZZVJLU2ltQnNhTVN5WXpqU2RwbmZoX2dlM1BUUFhQMUtncnU2LUtGMDRLWmhxcnVRZHc1NjB4QWZSUmxLNDY0OFphSFBrR2lpa1VJQW9ZZVV3cXY5eTVEQmM5a09sSWdtcWRUcVhmaXExTW5mSW5CTmhMWW85bkNHWTNhVUlnSlY1UExxWG91U2FuTWxGak9QSHFDRExDSVBaREstRXQ5bkdwN2wxVTYySXRJRkg2TFJYeXg3c1pwZ2tMS3NyYzl3YlU?oc=5",
+      "featured": false
+    },
+    {
+      "title": "National-brand restaurants and stores coming to north Bartow - Lakeland Ledger",
+      "city": "Bartow",
+      "category": "Restaurant",
+      "status": "Update",
+      "date": "Nov 17, 2026",
+      "summary": "National-brand restaurants and stores coming to north Bartow Lakeland Ledger",
+      "source": "Lakeland Ledger",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQm5GZEYwTGUtSkhaT1pnYU0yMFBUclFRdnNRWnlXOVdtd2YzZVBVMjBObHZaZUdwT0JJXzYxVW1qZmlXRTRLZ1hQbk5IMG5NMnUzQUhyRlBjZ0xsMHVhU2Q2Zk1FVGZqSXMzNUk1QTNHRlBLbXp0TGRxOEdMbGdrVmxuZlExeFF1cXZDQ3pYU2ZHNlpYQ3g3RUtjME9scHJWaFJJbXhSdEFPcGxTUEpLdGswMzhhcmF1anRGRGczVkc1MVVoMVlmQQ?oc=5",
       "featured": false
     },
     {
