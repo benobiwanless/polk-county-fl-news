@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19 02:09 UTC",
+  "last_updated": "2026-12-19 07:49 UTC",
   "feed_mode": "live-expanded",
   "items": [
     {
@@ -99,6 +99,18 @@
       "featured": false
     },
     {
+      "title": "South Dakota man, Davenport woman, allegedly ran a prostitution operation at Hotel Blackhawk - Dispatch Argus",
+      "city": "Davenport",
+      "category": "Hotel",
+      "status": "Update",
+      "date": "Dec 19, 2026",
+      "summary": "South Dakota man, Davenport woman, allegedly ran a prostitution operation at Hotel Blackhawk Dispatch Argus",
+      "source": "Dispatch Argus",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbzVnRU1ITEZCV3NJM1I2TVZhcWVVRWVlYmZ6a3F4eTVMajJ6b3hlclIzY2h2anhiRmxKQVUzMkJ1V3ZYQXU3WUR5OWd3S25pWEg1eDFJUXVaR0hsRjVxQ084OWd3QURLNk03R0VzUEx3dXJjbGdiQXdOZ2FPeTZtX2l3VnVyZl83UTVjbXo4SXM5bVMyUEVxQzlR?oc=5",
+      "featured": false
+    },
+    {
       "title": "South Dakota man, Davenport woman, allegedly ran a prostitution operation at Hotel Blackhawk - The Quad-City Times",
       "city": "Davenport",
       "category": "Hotel",
@@ -195,18 +207,6 @@
       "featured": false
     },
     {
-      "title": "2026 Construction Season - City of Davenport",
-      "city": "Davenport",
-      "category": "Development",
-      "status": "Update",
-      "date": "May 15, 2026",
-      "summary": "2026 Construction Season City of Davenport",
-      "source": "City of Davenport",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeXJHa2tNcEREVjhiNnBIZXBkWHJJTXRPcjROTzRhR3lmQnRRUnpkbUZKRnZUcFotSmhhVjgtZlVYWV8tenJYOTUzallVc0JDNzRESDVidjhFUUZkZEpCb3kzQWh3XzBtaHp2a213STc1aDBwdDZJX1paSkxjU1ZoTTk5ZmRUMlY0VV9NVXlxYjI0YzFNdERTN2NUUzVrOEZhRW9RTTRxM0lrWFRQTlQxVDRGeDhLYW9wR0prV3UxNkJQandx?oc=5",
-      "featured": false
-    },
-    {
       "title": "Downtown Davenport restaurant to close after 16 years - KWQC",
       "city": "Davenport",
       "category": "Restaurant",
@@ -219,15 +219,15 @@
       "featured": false
     },
     {
-      "title": "New $10 million grant aims to protect Lake Wales Ridge from development - Tampa Bay 28",
-      "city": "Lake Wales",
-      "category": "Development",
+      "title": "Haines City CRA Manager Targets Housing, Sidewalks as Amendment 3 Threatens About $3.5M - Daily Ridge",
+      "city": "Haines City",
+      "category": "Housing",
       "status": "Update",
-      "date": "Nov 10, 2026",
-      "summary": "New $10 million grant aims to protect Lake Wales Ridge from development Tampa Bay 28",
-      "source": "Tampa Bay 28",
+      "date": "Dec 10, 2026",
+      "summary": "Haines City CRA Manager Targets Housing, Sidewalks as Amendment 3 Threatens About $3.5M Daily Ridge",
+      "source": "Daily Ridge",
       "image": "",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPT0FxcDQycTBSQ01wUlhCck93UWFFdUhjVkstTVIwM1YyVVhjazVJMzNXQXY5V3RSTGFuQWtMamZfY0ZNRThBdXdlV3VYYUk3Ulg5bDZLUkVPUFh0eFREX25QMHZwU2FIOFVwOEp4dHJhRHFLSEs2dG12cEZZVm14WUh4WS1qN3R6QTNoYjFSUlVINUVSb2swLUZtYmRYbFVWYlRLMk9hSl9rb3oxSkdXWmZuVHp4WXM3cTRuczJUck94RzBWRmZrUm1WbEFWLVU?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONDNnUXFfcEJUN3ZFZ0FJeXZ5bktmWW1WSUVyYkJaQ1I2a3E5VzNNdURLQmMxZmd4am1fbFFRcEhtV3RiTy1QTUFtdTljblUzYW82MHhZUmh0eXNhbHNBLXoxV1NOX3lVLVFqQmNYcUYtWjNMdHFWQUFEbWpMNHBjcERIeVdZMTlLMkY4RExvOFNobkhsYWlIQURLR1E1NTRYZWUta3ZZVXdiU3FWVnVBWnBrTHNxekFPdldteQ?oc=5",
       "featured": false
     },
     {
@@ -267,6 +267,30 @@
       "featured": false
     },
     {
+      "title": "2026 Construction Season - City of Davenport",
+      "city": "Davenport",
+      "category": "Development",
+      "status": "Update",
+      "date": "May 15, 2026",
+      "summary": "2026 Construction Season City of Davenport",
+      "source": "City of Davenport",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeXJHa2tNcEREVjhiNnBIZXBkWHJJTXRPcjROTzRhR3lmQnRRUnpkbUZKRnZUcFotSmhhVjgtZlVYWV8tenJYOTUzallVc0JDNzRESDVidjhFUUZkZEpCb3kzQWh3XzBtaHp2a213STc1aDBwdDZJX1paSkxjU1ZoTTk5ZmRUMlY0VV9NVXlxYjI0YzFNdERTN2NUUzVrOEZhRW9RTTRxM0lrWFRQTlQxVDRGeDhLYW9wR0prV3UxNkJQandx?oc=5",
+      "featured": false
+    },
+    {
+      "title": "New $10 million grant aims to protect Lake Wales Ridge from development - Tampa Bay 28",
+      "city": "Lake Wales",
+      "category": "Development",
+      "status": "Update",
+      "date": "Nov 10, 2026",
+      "summary": "New $10 million grant aims to protect Lake Wales Ridge from development Tampa Bay 28",
+      "source": "Tampa Bay 28",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPT0FxcDQycTBSQ01wUlhCck93UWFFdUhjVkstTVIwM1YyVVhjazVJMzNXQXY5V3RSTGFuQWtMamZfY0ZNRThBdXdlV3VYYUk3Ulg5bDZLUkVPUFh0eFREX25QMHZwU2FIOFVwOEp4dHJhRHFLSEs2dG12cEZZVm14WUh4WS1qN3R6QTNoYjFSUlVINUVSb2swLUZtYmRYbFVWYlRLMk9hSl9rb3oxSkdXWmZuVHp4WXM3cTRuczJUck94RzBWRmZrUm1WbEFWLVU?oc=5",
+      "featured": false
+    },
+    {
       "title": "New housing development aims to help homeless people in Davenport - KWQC",
       "city": "Davenport",
       "category": "Housing",
@@ -288,18 +312,6 @@
       "source": "WVIK, Quad Cities NPR",
       "image": "",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVWxNbDlUWVhNQnF4RmQ0MERUdlJ0ZjRTRm1hWEotbFhudlhIVWVlQ3k3RUFsaVA4OUlmUVBzc3RVRVpZY3N1dG1hVi1vdklGWV9LN1ROQjRvTzkweUFiUGI5bGc0QTdfUE5sUXpRMWlEQmVuZ05qU01wMlJ3U1dPdWNCT3lqLVRzRGs1LWVwQVNvM2QtbGRQd2VDbEpJWEFlNkdfMEhBSHVfbGVXMEVBOXlJLTQ?oc=5",
-      "featured": false
-    },
-    {
-      "title": "Timber Ridge Apartments senior housing dedicated in Davenport - OurQuadCities",
-      "city": "Davenport",
-      "category": "Housing",
-      "status": "Update",
-      "date": "Oct 28, 2026",
-      "summary": "Timber Ridge Apartments senior housing dedicated in Davenport OurQuadCities",
-      "source": "OurQuadCities",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQVdwMEk2WURpUjdTZ3pzUTBhLVA5dHRFUHBzNjdwVVpkM3JSTVFhZDJhNnVUZ0lLSjMtSURlVWVFaE9pdFBsU1ByQ2lPd0FLeXJveDJ5Uk5mWnVWcEhMN0poQ1BpTmFDdkVfRk80QnUxdE9vMktfRElJMUhRUVRrWmlZbmVfQmRIcUF4OGVaSkx3eGktVkVUaERnRXpscVhsNVZwdU9vbWJoRzdO0gGyAUFVX3lxTFBWS2Y5SE1MZ2pJckVSckZ3LWdoQnlQWE9kQjBEeUVWYl9YQ2R6dlAyYThZNlJqSW96R2djQ3dUU29oczFfYzZVaEJMUEpfUW9RNjB4OFV0V1lOMFFENFRxZjZlTVA3NmJtUEpZc3c2M1lNcjAyU1Q1cEZKb3pKRkJIWUpSNV8xa1ZnYkhKZTNKRXN4a2x0T1U4MVRnMFVDWk5KLXhSdVIxYXhpa01XT196aUE?oc=5",
       "featured": false
     },
     {
@@ -375,18 +387,6 @@
       "featured": false
     },
     {
-      "title": "Polk County school board approves rezoning for high schools - FOX 13 Tampa Bay",
-      "city": "Polk County",
-      "category": "Community",
-      "status": "Coming Soon",
-      "date": "Jan 27, 2026",
-      "summary": "Polk County school board approves rezoning for high schools FOX 13 Tampa Bay",
-      "source": "FOX 13 Tampa Bay",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTmJTeHM0dkpjc3dHNS1QNzdwVmZVV1lqSW1NNlhRVEE0QnBPWmlFOWpiV0g5WkRWYkxpS1p0TGpiQUVXaDUwa0N5ZzU1TUJjWkxfZWpWdklxcktMWHlPU2FfZFdSal9ieFE0TW9RRnlzalJncUNhM2tsaks2UzBxZnNWTm1qTHFwM1VtYVdDQdIBlAFBVV95cUxPQUplZ2xQalFqTVA1ZTY1QWk1RnNtMFJDTlY4MFlKaG82bk9ETnQ0WkZQNHdBM2ZqWVQ5UFhVN0xBNENseXB1YWMyOXBQTDZQaHgzekl3VVNXbDd0c21kVGRHQmg4WWpJbDRmR1VLbk5SNm8zcnYtOWhJOXU4Y19uQkE5c1ZSdU5FTHlBNXRLLVVxaWFR?oc=5",
-      "featured": false
-    },
-    {
       "title": "PCPS Preparing for High School Rezoning - Polk County Public Schools",
       "city": "Polk County",
       "category": "Community",
@@ -396,6 +396,18 @@
       "source": "Polk County Public Schools",
       "image": "",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xZEZoUEw5LU0wc1RsVm5kLTNJWHIzOFpROHh0eFQ2OEJOQ1R4LVYwajB0U0NVYVB3UlM3QkVvcUI5TnphZi1UYjl2MW5Pdm1jY3JBUGhBb1BzWDg1TVV2RFRmdmpjRG1GajB5MVllZFRQMk1ERTliYmEtVjJ6QQ?oc=5",
+      "featured": false
+    },
+    {
+      "title": "Polk County school board approves rezoning for high schools - FOX 13 Tampa Bay",
+      "city": "Polk County",
+      "category": "Community",
+      "status": "Coming Soon",
+      "date": "Jan 27, 2026",
+      "summary": "Polk County school board approves rezoning for high schools FOX 13 Tampa Bay",
+      "source": "FOX 13 Tampa Bay",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTmJTeHM0dkpjc3dHNS1QNzdwVmZVV1lqSW1NNlhRVEE0QnBPWmlFOWpiV0g5WkRWYkxpS1p0TGpiQUVXaDUwa0N5ZzU1TUJjWkxfZWpWdklxcktMWHlPU2FfZFdSal9ieFE0TW9RRnlzalJncUNhM2tsaks2UzBxZnNWTm1qTHFwM1VtYVdDQdIBlAFBVV95cUxPQUplZ2xQalFqTVA1ZTY1QWk1RnNtMFJDTlY4MFlKaG82bk9ETnQ0WkZQNHdBM2ZqWVQ5UFhVN0xBNENseXB1YWMyOXBQTDZQaHgzekl3VVNXbDd0c21kVGRHQmg4WWpJbDRmR1VLbk5SNm8zcnYtOWhJOXU4Y19uQkE5c1ZSdU5FTHlBNXRLLVVxaWFR?oc=5",
       "featured": false
     },
     {
@@ -555,18 +567,6 @@
       "featured": false
     },
     {
-      "title": "Sol Vista by LGI Homes in Dundee FL - Livabl",
-      "city": "Dundee",
-      "category": "Housing",
-      "status": "Update",
-      "date": "Aug 06, 2026",
-      "summary": "Sol Vista by LGI Homes in Dundee FL Livabl",
-      "source": "Livabl",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1GVVlCZ0RScGJBLTR5U185dTZubjlUMUFLSG53dHRPRW1NMGpGSHRXR3htRTBGN25PWEdRR0xqbUxMdlctMkFLOWZqc1A3QWd2NDhjbA?oc=5",
-      "featured": false
-    },
-    {
       "title": "2 New Restaurants Opening in Downtown Auburndale (owner intervews) - Business Debut",
       "city": "Auburndale",
       "category": "Restaurant",
@@ -627,18 +627,6 @@
       "featured": false
     },
     {
-      "title": "Downtown Lakeland burger shop coming soon with nod to one of Polk's most influential musicians - Lakeland Ledger",
-      "city": "Lakeland",
-      "category": "Development",
-      "status": "Coming Soon",
-      "date": "Sep 19, 2025",
-      "summary": "Downtown Lakeland burger shop coming soon with nod to one of Polk's most influential musicians Lakeland Ledger",
-      "source": "Lakeland Ledger",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSUprMDFHdDNvQnlTc0Z6QXp2REEwSUg0WHA1Z19hdGtVRjNBSTlqMEtaOV85T05ZM0RuQWdWYmVqTkcwcjZBWkVlVndCX1VwTDhJYzJMRzNlMlBBSUwxR0lxZEQ2TktiQ0xYc09tbzJveDhEcEtvQ0M4Z044d2d5bmc4R1pNT2VOZXRGVjBxalJwZXhpZzUxSlVBc0t3cFNWazZ0WVFDNmthRDVaY1h6SmlXbC1RLUpmSldCTEozd1pwNHgxaWQzbkNjdFpRMXh3SkVORVdSSEFldmRJNmdRbg?oc=5",
-      "featured": false
-    },
-    {
       "title": "Lakeland Park Center brings new shops, 200+ jobs to Polk County - 83 Degrees Media",
       "city": "Lakeland",
       "category": "Community",
@@ -648,6 +636,18 @@
       "source": "83 Degrees Media",
       "image": "",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5NmpuQ1FfVE1nRkNFSjJuaHkwbUp4b2J0dzg3TDNlLXl5TXI5djhPOE1na01heXIxdEswODk4eE0zRkdjSjQ0MjJhaGRUMHJCaGJ1Vg?oc=5",
+      "featured": false
+    },
+    {
+      "title": "New $170 million Davenport-area resort community expected to boost economy - FOX 13 Tampa Bay",
+      "city": "Davenport",
+      "category": "Hotel",
+      "status": "Update",
+      "date": "Nov 15, 2023",
+      "summary": "New $170 million Davenport-area resort community expected to boost economy FOX 13 Tampa Bay",
+      "source": "FOX 13 Tampa Bay",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUUFxSzBiZHZ6ZmFGQ2xPeEc5RUxTNWhhVVV4MG9oZFltdzM4eWxVeExFQjhLb1hrSktpSGpkWTV4YVBuLTdNOFFSb3k0WDE1bkNpM2xRSS1UY1BoOV9leWt0V3l1aHBrMkRHM19ObVJ4U3RCdmo0ZEVjalUtbWZtbXlUdTk4N1lxNC0xSDRheUM0aDlhOWpQWDMxcUVvUklEU3kzWFBGRdIBrAFBVV95cUxNSndvTlN0NzgyMl9FSnI2aEF1QU9Rb0l1NFo4TUZFN0JpMlllaHNfZzB2ZGVCcURrNkFjUTBFaEtJY2N2UlQ4ZTd0cF9FODVIOEtzLU9HWUt2WFdKZzJfUEkyaU5NLUQ0VTJIUk85THhKTTFDWktGTHMyd3RtVWM4aWd5eHVoNzZ0dWltZjAwRlg1VnJ0QTRjY2owa1RMU3ZPQTRnc1ZkT2U5Q0Fp?oc=5",
       "featured": false
     },
     {
@@ -879,15 +879,15 @@
       "featured": false
     },
     {
-      "title": "AquaShine Express Opens Second Winter Haven Location Monday, Offering Free Car Washes Through December - The Manila Times",
-      "city": "Winter Haven",
-      "category": "Retail",
-      "status": "Update",
-      "date": "Nov 16, 2026",
-      "summary": "AquaShine Express Opens Second Winter Haven Location Monday, Offering Free Car Washes Through December The Manila Times",
-      "source": "The Manila Times",
+      "title": "St. Paul Christmas Hamper registration and donations now open - LakelandToday.ca",
+      "city": "Lakeland",
+      "category": "Development",
+      "status": "Grand Opening",
+      "date": "Nov 20, 2026",
+      "summary": "St. Paul Christmas Hamper registration and donations now open LakelandToday.ca",
+      "source": "LakelandToday.ca",
       "image": "",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPa1EyeUtQQXF1ZlM2ZzA5TW1HMmZQbFVUVFp6UWRvSXZUMFdRYjUwQTRhbHptLUx6ektIWU5lS3c2bTZnbERIZlRuRW1FZWRKUmVMdzVKVERaM210Nkxxb2locDZyWDlFcjBWQVZsUUlxQTRra3RXdFhIMUtVZllRLS1KM1J1eTlDbGlhZGJaSUhSem1OcGduWVVESjBTYV9iRXVLUnF6XzFWcjk3a09QcWJkdjJILU9vTE8zMzZRZi03WjExX0FkS3N5ODFmWUp1eE1WeTlKTlJfRTBKYmRKMHIzLWxKWkFMd3Z4NER4Mnl0TXhjekdTaXBYQVMyVTNibTZldDJn0gGLAkFVX3lxTE1jQXpNZjJGWFZUOEw1OTRnZ3RodU9TVDJQXy1NLU5kMHBCZjdmc1JVcy1YWGwxOUdQNTZVNUxreHREVVRpVVNBVmJJY1dxQUFtLW1KV0pjRUdaOENWSHBtWF9OMDlQbHdSTGV6R1BoYVBRMzRxZzBQNHp5MXlpckZfOXdHb2oxd3VLSjhabTBrSi1LLXNjZDBza1BEclJQX1I0Q3RZZ0gyV0pwT3dnbU9LbXZpZWRROHpPSnJWMm02Z0pXOWQ4em1Wd1RSSUZxelZGUlFmTURxLWU1ZHdEZ3dKNjBKQ1RDOWZwYkdxM0NUcERuaHNrNDJPLUtZLXVrTmRZeFJlaC1yRmF2aw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdlBqb1NrRENoLU0tdkRLaElNZ3U2UzU4blp0ODdiX01oRV9BMnl6ajJTWThLel83eGE3LUswTWh0VlpVS01pXzF3THVTcV93eURIY2l4b1JxNTB2NktYWmRURjViY3BmMThna3ZBcGtVd3l4dS1qd1FEMG5nUnZxZFhIQ1NjZFNEekpNbG94MFZ3WEdsbjNIVDkwX0xIQ1kycml4V0lWX1NrZkltZzZGRw?oc=5",
       "featured": false
     },
     {
