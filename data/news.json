@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22 03:52 UTC",
+  "last_updated": "2026-12-22 10:54 UTC",
   "feed_mode": "live-expanded",
   "items": [
     {
@@ -147,18 +147,6 @@
       "featured": false
     },
     {
-      "title": "South Dakota man, Davenport woman, allegedly ran a prostitution operation at Hotel Blackhawk - Dispatch Argus",
-      "city": "Davenport",
-      "category": "Hotel",
-      "status": "Update",
-      "date": "Dec 19, 2026",
-      "summary": "South Dakota man, Davenport woman, allegedly ran a prostitution operation at Hotel Blackhawk Dispatch Argus",
-      "source": "Dispatch Argus",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbzVnRU1ITEZCV3NJM1I2TVZhcWVVRWVlYmZ6a3F4eTVMajJ6b3hlclIzY2h2anhiRmxKQVUzMkJ1V3ZYQXU3WUR5OWd3S25pWEg1eDFJUXVaR0hsRjVxQ084OWd3QURLNk03R0VzUEx3dXJjbGdiQXdOZ2FPeTZtX2l3VnVyZl83UTVjbXo4SXM5bVMyUEVxQzlR?oc=5",
-      "featured": false
-    },
-    {
       "title": "South Dakota man, Davenport woman, allegedly ran a prostitution operation at Hotel Blackhawk - The Quad-City Times",
       "city": "Davenport",
       "category": "Hotel",
@@ -195,6 +183,18 @@
       "featured": false
     },
     {
+      "title": "Retail theft at Davenport's RaceTrac store - Polk County Sheriff's Office",
+      "city": "Davenport",
+      "category": "Retail",
+      "status": "Update",
+      "date": "Nov 25, 2026",
+      "summary": "Retail theft at Davenport's RaceTrac store Polk County Sheriff's Office",
+      "source": "Polk County Sheriff's Office",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTVk5UDFnUXc5LU9nMzNvLTRma1B0QTZQNVZwVXczQ2Q4eGdKazliNS1nVWxwUExEclYwaDlWR0dhV2cweVpPeHFBNnJHZ2hqTlhzbVYzZVRtSTR5amtncDBLdWdJajlpb21mLVloN3gzdDFURXVOWjZvOFFOUWhIdi05S3VMLWpMTW03UHJlcjhRU21jTXRTVHpqTmNIWm81ZV9yNlVtVjcxX1JRd1VsQmxVazd2WkhDUUZqQw?oc=5",
+      "featured": false
+    },
+    {
       "title": "Haines City CRA Manager Targets Housing, Sidewalks as Amendment 3 Threatens About $3.5M - Daily Ridge",
       "city": "Haines City",
       "category": "Housing",
@@ -216,18 +216,6 @@
       "source": "Insider NJ",
       "image": "",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcGp4QnpzVW9YaDV1d0NZTXdSNGxTRV9LcHZzWDk4M2FLUzhzT0ExV2xjU0dJY0pVV1JfUEZMTEV0MDhSekZwaWJ6cUlpbXN2c0E4SGc0Z1ZmeWgtUUhhaWRGUXEtZDIzdy13LXVQMFQ0dk91Q1M4LWk0TEt6TXNYWlVaQ29NQmlBWEpUSVBqSlhOUE9ORkFvN3Y1Z3luOW9wQ1hXejIycGYyQ2t2YVBDMDhiazA?oc=5",
-      "featured": false
-    },
-    {
-      "title": "John Deere Foundation Commits $1 Million to Housing in Davenport - John Deere",
-      "city": "Davenport",
-      "category": "Housing",
-      "status": "Update",
-      "date": "Sep 08, 2026",
-      "summary": "John Deere Foundation Commits $1 Million to Housing in Davenport John Deere",
-      "source": "John Deere",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NSTJ5WGFDMGNHS3FyRU0yVy1hVmRjSVg4Z1JOWjlUcHB0dzgza1Zlb1lhQmtZZzkyamNTMGFNcnVSSElSNWpUSTdjM3k5Ukl6bTluS1hhbHVpa2w3YkhwYmVteG0yLTRSeW9KOEV1eENIRHFSbWlFajc1bXU?oc=5",
       "featured": false
     },
     {
@@ -279,6 +267,18 @@
       "featured": false
     },
     {
+      "title": "John Deere Foundation Commits $1 Million to Housing in Davenport - John Deere",
+      "city": "Davenport",
+      "category": "Housing",
+      "status": "Update",
+      "date": "Sep 08, 2026",
+      "summary": "John Deere Foundation Commits $1 Million to Housing in Davenport John Deere",
+      "source": "John Deere",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NSTJ5WGFDMGNHS3FyRU0yVy1hVmRjSVg4Z1JOWjlUcHB0dzgza1Zlb1lhQmtZZzkyamNTMGFNcnVSSElSNWpUSTdjM3k5Ukl6bTluS1hhbHVpa2w3YkhwYmVteG0yLTRSeW9KOEV1eENIRHFSbWlFajc1bXU?oc=5",
+      "featured": false
+    },
+    {
       "title": "Jersey Shore University Medical Center Foundation Names Keely Davenport as Executive Director of Development - Hackensack Meridian Health",
       "city": "Davenport",
       "category": "Development",
@@ -288,18 +288,6 @@
       "source": "Hackensack Meridian Health",
       "image": "",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSkRjR2k5bkdUYnBQWng3c19TUFp4SC1wMUZTWk5wQTV2eG1kcGhLOVF6dmJrMzgyQ0R2dG1YZTkxY2VhUVR2S0pwcFRYRTRTOG90OXJqSnF4ZXBGNWlFcDNfVFltWmdoV2hjX0t1bzI2TDFORTB6Ri1CdlRfanpaZDk2M3hGbl9ZeW9KYjNqMDR0S3drbE40LXBCTDNmRmNUSFVHd1hTYlM0dHFOOXhyWXRtMEtWWGZNSjVEYUNyV2hGem5wX3psX1pCWHJLeDNZ?oc=5",
-      "featured": false
-    },
-    {
-      "title": "Haines City CRA Manager Targets Housing, Amendment 3 Risk - Hoodline",
-      "city": "Haines City",
-      "category": "Housing",
-      "status": "Update",
-      "date": "Dec 10, 2026",
-      "summary": "Haines City CRA Manager Targets Housing, Amendment 3 Risk Hoodline",
-      "source": "Hoodline",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNENYYnd1YUZpVkZja0k3RXF3NnlJa3NQV1doS2NFZjYzMmpLUjV5QjZrb2tEaGNwQjJmNEQwczRiU3JCSUtpRy16VmJQd1JlSlFSWmpzT3R3REV5UEdfbDBFWGFhVkduTnZLZS1maDRSYTRYTS13TlpsVTN4SU9EX0IzMnBpcTR2UjJyYTdiQTUtWTlZTDg5RnVCbWdlYlcySzNYZzVB?oc=5",
       "featured": false
     },
     {
@@ -963,18 +951,6 @@
       "featured": false
     },
     {
-      "title": "Publix navigates patchwork of county, city liquor store codes for new Havendale Boulevard site - Lakeland Ledger",
-      "city": "Lakeland",
-      "category": "Retail",
-      "status": "Update",
-      "date": "Jan 27, 2023",
-      "summary": "Publix navigates patchwork of county, city liquor store codes for new Havendale Boulevard site Lakeland Ledger",
-      "source": "Lakeland Ledger",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQOFI0V01PQjRWOS10M0dTSDZ3U1hEREkzZGprV1VaUTB1S3BMb0lwenJ3SUNuOGhfX2p5czNrWmhhaDU3NVAta2xLTDU0eEgzWEk0S3JPVFRzMWtHaEduX0s3UXhaMl9mNld4b1kzZjNBSkVXU0w5RjkyOWhEUlVua0ZRRGZyUm5hZlJmY25PV1RjRjczTUFWcm1uY2RiQ1EtQ1o0MklycEFqR1ZkTE1NZi1hZ0t2OHpLdktQU2dndDI4UmZtdVpCRFE2b0lNS0J6OGw5dGpWUXlJejVWMktkQ1UtNkU0Y0Y5UGsxcDBFazZyS3M?oc=5",
-      "featured": false
-    },
-    {
       "title": "Berry Town Center to Be Filled Soon; Expansion to Begin - Lakeland Ledger",
       "city": "Lakeland",
       "category": "Development",
@@ -996,6 +972,18 @@
       "source": "Lakeland Ledger",
       "image": "",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOVkwZElLN3p6VlZXYnl4cUVqQWNpUmZiOHdFcUUwY0RkdUtCZGZFZmw5YXZXd3B4SEpCZzEzUGNOWE9mb2dUbS1UYzVJdzZDVzJJTUJBVE1IeUF1ZndyQXFsSmF4QlpBdEVfM1I3SzVmWWkwNVVEWDBZMmlTVDBFb3EzOUNXS18wZGgzUjhsME9NTDdpY1czOEI1b29wZXU2bVl2QkF6UDRMTzdSb19GMGpHNzRTbDVwdmc?oc=5",
+      "featured": false
+    },
+    {
+      "title": "Publix navigates patchwork of county, city liquor store codes for new Havendale Boulevard site - Lakeland Ledger",
+      "city": "Lakeland",
+      "category": "Retail",
+      "status": "Update",
+      "date": "Jan 27, 2023",
+      "summary": "Publix navigates patchwork of county, city liquor store codes for new Havendale Boulevard site Lakeland Ledger",
+      "source": "Lakeland Ledger",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQOFI0V01PQjRWOS10M0dTSDZ3U1hEREkzZGprV1VaUTB1S3BMb0lwenJ3SUNuOGhfX2p5czNrWmhhaDU3NVAta2xLTDU0eEgzWEk0S3JPVFRzMWtHaEduX0s3UXhaMl9mNld4b1kzZjNBSkVXU0w5RjkyOWhEUlVua0ZRRGZyUm5hZlJmY25PV1RjRjczTUFWcm1uY2RiQ1EtQ1o0MklycEFqR1ZkTE1NZi1hZ0t2OHpLdktQU2dndDI4UmZtdVpCRFE2b0lNS0J6OGw5dGpWUXlJejVWMktkQ1UtNkU0Y0Y5UGsxcDBFazZyS3M?oc=5",
       "featured": false
     },
     {
@@ -1068,6 +1056,18 @@
       "source": "Lakeland Ledger",
       "image": "",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTVFjMXFRNVRkMGtjMkppaDRnSjNDUjFFUV9GbGxMNERoV0ZvbW1FQW85OUxvbmNTRzRORENWTHRuOTVpMk1nOXBFcFpsR2Jkak5aVFI4QUhtN1BNSWczbXhTc2lrcENoTkVuaHFiZmxCU3Z2VjdtZXBoN04xeUQ3ZHRNa1I0clVxMXFIc1VxX2w5M2hxU1RlZ2lhTGhCdlpCWmtEbWdQOVgyc1VPMWQ0WHNvUVBxd1Vlb3ZmQk1vTUVxdzRFOGc?oc=5",
+      "featured": false
+    },
+    {
+      "title": "Winter Haven residents fume over zoning change on Thompson Nursery Road - Lakeland Ledger",
+      "city": "Lakeland",
+      "category": "Infrastructure",
+      "status": "Update",
+      "date": "Dec 10, 2025",
+      "summary": "Winter Haven residents fume over zoning change on Thompson Nursery Road Lakeland Ledger",
+      "source": "Lakeland Ledger",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOLWNEZy1QbWlaazVwZmE2TjktdVN4QWNNTllxcllGN0lwZUtFZjl5S1Y2ay12MUxzN1FnLUFEdE1nMmZIb05TTEl2QTZmRWhNTDZQTEVCcndDLUd2NGhmaDBhVFlOc05VdjlUeXFIMkprX3dtNkQ5RTFSRVVld3JmZllLRkdNT2k4MERuQW55eEhORWZVUExYTkplRVdObWpWd1Bzdy1rVWRXNWNPalBQczJqUEFudmpxYTJYVEVwVHUyV2o2VjB1VE82eDgtUlFVaHdvbkI3WTNFQQ?oc=5",
       "featured": false
     },
     {
